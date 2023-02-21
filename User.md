@@ -147,6 +147,6 @@
 ```
 ### Expected exceptions
 ```
-404 {message: "Could not find}
+404 {message: "Could not find"}
 500 {message: "Server error"}
 ```

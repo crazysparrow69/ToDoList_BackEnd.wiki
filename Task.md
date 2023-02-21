@@ -52,7 +52,6 @@
     categories?: string,
     isCompleted?: boolean,
     deadline?: string,
-    user?: string,
     createdAt?: string,
     updatedAt?: string,
     page?: number,

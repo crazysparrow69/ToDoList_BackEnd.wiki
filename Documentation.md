@@ -5,4 +5,5 @@
 * [User](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User)
 * [Auth](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Auth)
 * [Category](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Category)
+* [Task](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Task)
 

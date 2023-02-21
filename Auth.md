@@ -21,7 +21,7 @@
    _id: string,
    username: string,
    email: string,
-   createdat: string,
+   createdAt: string,
    updatedAt: string,
 }
 ```

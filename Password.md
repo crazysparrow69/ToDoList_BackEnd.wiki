@@ -1,6 +1,6 @@
 # Navigation
 
-* [Change password](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Password#post)
+* [Is password valid](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Password#post)
 
 ## POST /
 ### Authorisation
@@ -16,7 +16,7 @@
 ### Response body
 ```
 {
-  message: "succes"
+  message: "Succes"
 }
 ```
 ### Expected exceptions

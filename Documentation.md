@@ -3,3 +3,5 @@
 ## EndPoints
 
 * [User](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User)
+* [Auth](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Auth)
+

@@ -152,6 +152,7 @@
 ```
 ### Expected exceptions
 ```
+400 {message: "Id required"}
 404 {message: "Could not find category"}
 500 {message: "Internal server error"}
 ```

@@ -1,10 +1,10 @@
 # Navigation
 
-* [Get user by id](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/_new#get-useruserid)
-* [Get all users](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/_new#get-user)
-* [Create user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/_new#post-user)
-* [Update user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/_new#patch-useruserid)
-* [Delete user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/_new#delete-useruserid)
+* [Get user by id](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-useruserid)
+* [Get all users](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-user)
+* [Create user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#post-user)
+* [Update user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#patch-useruserid)
+* [Delete user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#delete-useruserid)
 
 ## GET /user:userId
 ### Authorisation

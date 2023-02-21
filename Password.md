@@ -1,6 +1,6 @@
 # Navigation
 
-* [Is password valid](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Password#post)
+* [Verify password](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Password#post)
 
 ## POST /
 ### Authorisation

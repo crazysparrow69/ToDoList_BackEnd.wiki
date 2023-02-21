@@ -47,6 +47,8 @@
   _id: string,
   username: string,
   email: string,
+  createdat: string,
+  updatedAt: string,
 }[]
 ```
 ### Expected exceptions

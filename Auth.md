@@ -1,7 +1,7 @@
 # Navigation
 
-* [Login](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#post)
-* [AuthMe](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-me)
+* [Login](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Auth#post)
+* [AuthMe](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Auth#get-me)
 
 ## POST /
 ### Authorisation

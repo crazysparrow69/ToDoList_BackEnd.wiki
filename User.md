@@ -29,7 +29,7 @@
 ```
 403 {message: "No access"}
 404 {message: "Could not find"}
-500 {message: "Server error"}
+500 {message: "Internal server error"}
 ```
 ***
 
@@ -53,7 +53,7 @@
 ```
 ### Expected exceptions
 ```
-500 {message: "Server error"}
+500 {message: "Internal server error"}
 ```
 
 
@@ -86,7 +86,7 @@
 ```
 400 {message: "Incorrect data", errors: string[]}
 400 {message: "You already have account"}
-500 {message: "Server error"}
+500 {message: "Internal server error"}
 ```
 
 
@@ -121,7 +121,7 @@
 ```
 400 {message: "Incorrect data", errors: string[]}
 404 {message: "Could not find"}
-500 {message: "Server error"}
+500 {message: "Internal server error"}
 ```
 
 
@@ -148,5 +148,5 @@
 ### Expected exceptions
 ```
 404 {message: "Could not find"}
-500 {message: "Server error"}
+500 {message: "Internal server error"}
 ```

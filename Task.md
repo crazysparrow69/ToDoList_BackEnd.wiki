@@ -25,7 +25,8 @@
   description: string,
   categories: string[],
   isCompleted: boolean,
-  deadline: string,
+  deadline: date,
+  dateOfComplition: date,
   user: string,
   createdAt: string,
   updatedAt: string
@@ -41,7 +42,7 @@
 
 
 ## GET /task
-### Authorisation
+### Authorization
 ```Bearer <JWT AccessToken>```
 ### Request options
 ``` 
@@ -51,7 +52,7 @@
     description?: string,
     categories?: string,
     isCompleted?: boolean,
-    deadline?: string,
+    deadline?: date,
     createdAt?: string,
     updatedAt?: string,
     page?: number,
@@ -67,7 +68,8 @@
   description: string,
   categories: string[],
   isCompleted: boolean,
-  deadline: string,
+  deadline: date,
+  dateOfComplition: date,
   user: string,
   createdAt: string,
   updatedAt: string
@@ -94,7 +96,7 @@
     description: string,
     categories?: string,
     user: string,
-    deadline?: string,
+    deadline?: date,
     isCompleted?: boolean
   }
 } 
@@ -107,7 +109,8 @@
   description: string,
   categories: string[],
   isCompleted: boolean,
-  deadline: string,
+  deadline: date,
+  dateOfComplition: date,
   user: string,
   createdAt: string,
   updatedAt: string
@@ -136,8 +139,8 @@
   title?: string,
   description?: string,
   categories?: string[],
-  isCompleted?: boolean,
-  deadline?: string,
+  deadline?: date,
+  isCompleted?: boolean
   }
 } 
 ```
@@ -180,3 +183,14 @@
 404 {message: "Could not find task"}
 500 {message: "Internal server error"}
 ```
+
+## GET /task/stats
+### Authorisation
+```Bearer <JWT AccessToken>```
+### Request options
+```none```
+### Response body
+{
+  date: date,
+  counter: number
+}[10]

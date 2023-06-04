@@ -7,5 +7,5 @@
 * [Category](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Category)
 * [Task](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Task)
 * [Password](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Password)
-* [Password](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image)
+* [Image](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image)
 

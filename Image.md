@@ -1,9 +1,9 @@
 # Navigation
 
-* [GET](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image#get)
-* [POST](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image#post)
+* [GET](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image#get-image)
+* [POST](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/Image#post-image)
 
-## GET /
+## GET /image
 ### Authorisation
 ```Bearer <JWT AccessToken>```
 ### Request options
@@ -26,7 +26,7 @@
 ***
 
 
-## POST /
+## POST /image
 ### Authorisation
 ```Bearer <JWT AccessToken>```
 ### Request options

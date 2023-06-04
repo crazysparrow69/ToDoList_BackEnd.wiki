@@ -69,7 +69,6 @@
  body: {
     email: string,
     login: string,
-    avatarUrl?: string,
     firstPass: string,
   }
 } 
@@ -106,7 +105,6 @@
  body: {
     email?: string,
     login?: string,
-    avatarUrl?: string,
     password?: string,
   }
 } 

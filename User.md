@@ -108,12 +108,11 @@
 
 ***
 
-## POST /user/signup
+## POST /user/signin
 ### Request options
 ``` 
 {
  body: {
-    username: string,
     email: string,
     password: string
   }
@@ -127,30 +126,13 @@
 ```
 ### Expected exceptions
 ```
-400 {
-  "message": "Email already in use",
-  "error": "Bad Request",
-  "statusCode": 400
+404 {
+  "message": "User not found",
+  "error": "Not Found",
+  "statusCode": 404
 }
 400 {
-  "message": [
-    "email must be an email"
-  ],
-  "error": "Bad Request",
-  "statusCode": 400
-}
-400 {
-  "message": [
-    "password must be longer than or equal to 6 characters"
-  ],
-  "error": "Bad Request",
-  "statusCode": 400
-}
-400 {
-  "message": [
-    "password must be longer than or equal to 6 and shorter than or equal to 20 characters",
-    "password must be a string"
-  ],
+  "message": "Invalid password",
   "error": "Bad Request",
   "statusCode": 400
 }

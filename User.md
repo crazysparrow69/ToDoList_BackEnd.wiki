@@ -139,59 +139,64 @@
 ```
 
 
-## PATCH /user:userId
-### Authorisation
+## PATCH /user
+### Authorization
 ```Bearer <JWT AccessToken>```
 ### Request options
 ``` 
 {
- params: {
-    id: string
-  },
-
  body: {
+    username?: string,
     email?: string,
-    login?: string,
-    password?: string,
   }
-} 
+}
 ```
 ### Response body
 ```
 {
- message: "Success"
+  "_id": ObjectId,
+  "username": string,
+  "email": string,
+  "avatar": ObjectId{ref: Avatar},
+  "createdAt": Date,
+  "updatedAt": Date
 }
 ```
 ### Expected exceptions
 ```
-400 {message: "Incorrect data", errors: string[]}
-404 {message: "Could not find"}
-500 {message: "Internal server error"}
+400 {
+  "message": [
+    "username must be longer than or equal to 3 and shorter than or equal to 20 characters",
+    "username must be a string"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "email must be longer than or equal to 1 and shorter than or equal to 100 characters",
+    "email must be an email"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
 ```
 
 
 ***
 
 
-## DELETE /user:userId
-### Authorisation
+## DELETE /user
+### Authorization
 ```Bearer <JWT AccessToken>```
-### Request options
-``` 
-{
- params: {
-    id: string
-  },
-} 
+### Response
 ```
-### Response body
-```
-{
-  message: "Success"
-}
+204 No Content
 ```
 ### Expected exceptions
 ```
-404 {message: "Could not find"}
-500 {message: "Internal server error"}
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
+}
 ```

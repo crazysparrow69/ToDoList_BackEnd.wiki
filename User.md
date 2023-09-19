@@ -12,12 +12,12 @@
 ### Response body
 ```
 {
-  _id: string,
+  _id: ObjectId,
   username: string,
   email: string,
-  tasks: ObjectId<Task>[],
-  categories: ObjectId<Category>[],
-  avatar: ObjectId<Avatar>,
+  tasks: ObjectId{ref: Task}[],
+  categories: ObjectId{ref: Category}[],
+  avatar: ObjectId{ref: Avatar},
   createdAt: Date,
   updatedAt: Date
 }
@@ -33,25 +33,25 @@
 
 
 ## GET /user
-### Authorisation
+### Authorization
 ```Bearer <JWT AccessToken>```
-### Request options
-``` 
-{} 
-```
 ### Response body
 ```
 {
-  _id: string,
+  _id: ObjectId,
   username: string,
   email: string,
+  avatar: ObjectId{ref: Avatar},
   createdat: string,
   updatedAt: string,
 }[]
 ```
 ### Expected exceptions
 ```
-500 {message: "Internal server error"}
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
+}
 ```
 
 

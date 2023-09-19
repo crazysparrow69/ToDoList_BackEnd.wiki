@@ -43,7 +43,7 @@
   email: string,
   avatar: ObjectId{ref: Avatar},
   createdat: string,
-  updatedAt: string,
+  updatedAt: string
 }[]
 ```
 ### Expected exceptions
@@ -58,32 +58,52 @@
 ***
 
 
-## POST /user
-### Authorisation
-```Bearer <JWT AccessToken>```
+## POST /user/signup
 ### Request options
 ``` 
 {
  body: {
+    username: string,
     email: string,
-    login: string,
-    firstPass: string,
+    password: string
   }
 } 
 ```
 ### Response body
 ```
 {
-  _id: string,
-  username: string,
-  email: string,
+  token: string
 }
 ```
 ### Expected exceptions
 ```
-400 {message: "Incorrect data", errors: string[]}
-400 {message: "You already have account"}
-500 {message: "Internal server error"}
+400 {
+  "message": "Email already in use",
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "email must be an email"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "password must be longer than or equal to 6 characters"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "password must be longer than or equal to 6 and shorter than or equal to 20 characters",
+    "password must be a string"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
 ```
 
 

@@ -6,17 +6,9 @@
 * [Update user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#patch-useruserid)
 * [Delete user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#delete-useruserid)
 
-## GET /user:userId
+## GET /user/me
 ### Authorisation
 ```Bearer <JWT AccessToken>```
-### Request options
-``` 
-{
-  params: {
-    id: string,
-  }
-} 
-```
 ### Response body
 ```
 {

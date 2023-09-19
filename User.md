@@ -7,7 +7,7 @@
 * [Delete user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#delete-useruserid)
 
 ## GET /user/me
-### Authorisation
+### Authorization
 ```Bearer <JWT AccessToken>```
 ### Response body
 ```
@@ -15,13 +15,19 @@
   _id: string,
   username: string,
   email: string,
+  tasks: ObjectId<Task>[],
+  categories: ObjectId<Category>[],
+  avatar: ObjectId<Avatar>,
+  createdAt: Date,
+  updatedAt: Date
 }
 ```
 ### Expected exceptions
 ```
-403 {message: "No access"}
-404 {message: "Could not find"}
-500 {message: "Internal server error"}
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
+}
 ```
 ***
 

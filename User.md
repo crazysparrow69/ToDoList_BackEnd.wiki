@@ -40,7 +40,6 @@
 {
   _id: ObjectId,
   username: string,
-  email: string,
   avatar: ObjectId{ref: Avatar},
   createdat: string,
   updatedAt: string

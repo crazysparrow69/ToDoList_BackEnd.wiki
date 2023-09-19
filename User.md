@@ -1,6 +1,6 @@
 # Navigation
 
-* [Get user by id](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-useruserid)
+* [Get user by id](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-user)
 * [Get all users](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#get-user)
 * [Create user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#post-user)
 * [Update user](https://github.com/crazysparrow69/ToDoList_BackEnd/wiki/User#patch-useruserid)

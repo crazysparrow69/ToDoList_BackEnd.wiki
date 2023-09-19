@@ -90,13 +90,6 @@
 }
 400 {
   "message": [
-    "password must be longer than or equal to 6 characters"
-  ],
-  "error": "Bad Request",
-  "statusCode": 400
-}
-400 {
-  "message": [
     "password must be longer than or equal to 6 and shorter than or equal to 20 characters",
     "password must be a string"
   ],
